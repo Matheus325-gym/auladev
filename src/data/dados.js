@@ -12,7 +12,7 @@ const menu=[
     titulo:"Mouse",
     categoria:"aventura",
     preco:100.00,
-     img:"/src/assets/img.jpg",
+    img:"/src/assets/img.jpg",
     descricao:"Rato motorizado top"
 },
 {
@@ -36,7 +36,7 @@ const menu=[
     titulo:"Jogo Mario",
     categoria:"acao",
     preco:20.00,
-     img:"/src/assets/img.jpg",
+    img:"/src/assets/img.jpg",
     descricao:"Jogo do mario bros"
 },
 {
@@ -44,7 +44,7 @@ const menu=[
     titulo:"Jogo do Sonic",
     categoria:"acao",
     preco:70.00,
-     img:"/src/assets/img.jpg",
+    img:"/src/assets/img.jpg",
     descricao:"Jogo voando alto"
 },
 
